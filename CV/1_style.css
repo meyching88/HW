@@ -1,0 +1,216 @@
+/* Reset and Base Styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: #f5f5f5;
+    color: #333;
+    line-height: 1.5; 
+    padding: 20px;
+}
+
+.resume-container {
+    max-width: 800px;
+    margin: 0 auto;
+    background-color: white;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1); /* Subtle shadow */
+    display: flex;
+    border-radius: 8px; 
+    overflow: hidden; 
+}
+
+/* --- Left Column (Sidebar) --- */
+.left-column {
+    flex: 1;
+    background-color: #2c3e50; /* Dark Blue */
+    color: white;
+    padding: 30px 25px; 
+}
+
+.img-left {
+    padding-bottom: 25px;
+    text-align: center;
+}
+
+.img-left img {
+    width: 130px; 
+    height: 130px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 3px solid #ecf0f1; /* Light border around image */
+}
+
+/* Left Column Section Styling */
+.left-column h2 {
+    font-size: 1.1rem;
+    margin: 25px 0 10px 0;
+    color: #ecf0f1;
+    border-bottom: 1px solid #34495e; /* Subtle separator */
+    padding-bottom: 5px;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+/* Contact Section */
+.contact p {
+    margin-bottom: 10px;
+    font-size: 0.95rem;
+    color: #bdc3c7;
+}
+.contact p strong {
+    color: #ecf0f1; /* Highlights the label */
+    display: inline-block;
+    margin-bottom: 2px;
+}
+
+/* Education Separator */
+.separator {
+    border-top: 1px solid #34495e;
+    margin: 15px 0;
+}
+
+/* Education Item */
+.education-item {
+    margin-bottom: 15px;
+}
+.education-item h3 {
+    font-size: 1rem;
+    color: #ecf0f1;
+    margin-bottom: 2px;
+}
+.education-item h4 {
+    font-size: 0.95rem;
+    color: #bdc3c7;
+    margin-bottom: 3px;
+}
+.education-item p {
+    font-size: 0.85rem;
+    color: #95a5a6;
+    line-height: 1.4;
+}
+
+/* Skills and Languages Lists */
+.skills-list, .languages-list {
+    list-style-type: none;
+    padding-left: 0;
+}
+.skills-list li, .languages-list li {
+    margin-bottom: 5px;
+    font-size: 0.95rem;
+    color: #bdc3c7;
+    padding-left: 15px;
+    position: relative;
+}
+/* Custom bullet point for a clean look */
+.skills-list li::before, .languages-list li::before {
+    content: "•";
+    color: #f39c12; /* Accent color - a subtle gold/orange */
+    font-weight: bold;
+    display: inline-block;
+    width: 1em;
+    margin-left: -1em;
+}
+
+/* --- Right Column (Main Content) --- */
+.right-column {
+    flex: 2;
+    padding: 30px;
+}
+
+/* Name and Title */
+.name-title {
+    padding-bottom: 15px;
+    margin-bottom: 30px;
+    border-bottom: 2px solid #e0e0e0; 
+}
+
+.name-title h1 {
+    font-size: 2.5rem;
+    margin-bottom: 5px;
+    color: #2c3e50;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+
+.name-title h2 {
+    font-size: 1.2rem;
+    font-weight: 300; 
+    color: #7f8c8d;
+    text-transform: capitalize;
+    letter-spacing: 1px;
+}
+
+/* Right Column Section Header (stronger accent) */
+.section-header {
+    font-size: 1.4rem;
+    margin-top: 0;
+    margin-bottom: 20px;
+    color: #2c3e50;
+    border-bottom: 2px solid #2c3e50; /* Strong accent line matching sidebar color */
+    padding-bottom: 5px;
+    text-transform: uppercase;
+}
+
+/* About Me Section */
+.about-me {
+    margin-bottom: 30px;
+}
+.about-me p {
+    font-size: 1rem;
+    line-height: 1.6;
+}
+
+/* Project Separator */
+.project-separator {
+    border-top: 1px dashed #cccccc; /* Dashed line for subtle separation */
+    margin: 15px 0;
+}
+
+/* Project Experience */
+.project {
+    margin-bottom: 0;
+}
+
+.project h3 {
+    font-size: 1.1rem;
+    font-weight: bold;
+    margin-bottom: 3px;
+    color: #2c3e50;
+}
+
+.project .date {
+    font-size: 0.85rem;
+    color: #7f8c8d;
+    margin-bottom: 5px;
+    display: block;
+}
+
+.project p {
+    font-size: 0.95rem;
+    line-height: 1.5;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .resume-container {
+        flex-direction: column;
+    }
+    
+    .left-column {
+        order: 2; /* Move contact details below the main profile/summary on mobile */
+        padding: 20px;
+    }
+    
+    .right-column {
+        order: 1;
+        padding: 20px;
+    }
+
+    .name-title {
+        text-align: center;
+    }
+}

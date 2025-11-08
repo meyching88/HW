@@ -1,0 +1,144 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+body {
+  background: #e9eef3;
+}
+
+.cv-container {
+  max-width: 850px;
+  background: #fff;
+  margin: 40px auto;
+  border-radius: 10px;
+  padding: 40px 50px;
+  box-shadow: 0 0 20px rgba(0,0,0,0.1);
+}
+
+/* HEADER */
+.header {
+  text-align: center;
+  border-bottom: 2px solid #007bff;
+  padding-bottom: 20px;
+}
+
+.profile-pic img {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 4px solid #007bff;
+  margin-bottom: 10px;
+}
+
+.header h1 {
+  font-size: 1.8rem;
+  color: #007bff;
+  letter-spacing: 1px;
+}
+
+.header h2 {
+  font-size: 1rem;
+  color: #555;
+  margin-bottom: 10px;
+}
+
+.contact-info {
+  font-size: 0.9rem;
+  color: #666;
+}
+
+/* SECTION TITLES */
+section h3 {
+  color: #007bff;
+  text-transform: uppercase;
+  font-size: 1.1rem;
+  margin-bottom: 10px;
+  border-bottom: 2px solid #007bff;
+  display: inline-block;
+  padding-bottom: 4px;
+}
+
+/* ABOUT */
+.about {
+  margin: 25px 0;
+  color: #333;
+  line-height: 1.6;
+}
+
+/* MAIN CONTENT */
+.main-content {
+  display: flex;
+  gap: 30px;
+  margin: 30px 0;
+}
+
+.left, .right {
+  flex: 1;
+}
+
+.item {
+  margin-bottom: 15px;
+}
+
+.item h4 {
+  color: #333;
+  font-size: 1rem;
+  margin-bottom: 3px;
+}
+
+.date {
+  font-size: 0.85rem;
+  color: #888;
+  margin-bottom: 5px;
+}
+
+/* SKILLS */
+.bottom-section {
+  display: flex;
+  justify-content: space-between;
+  gap: 30px;
+  margin-top: 20px;
+}
+
+.skills {
+  flex: 1;
+}
+
+.skill-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.skill-list span {
+  background: #007bff;
+  color: #fff;
+  padding: 5px 12px;
+  border-radius: 20px;
+  font-size: 0.9rem;
+}
+
+/* REFERENCE */
+.reference {
+  flex: 1;
+}
+
+.reference p {
+  font-size: 0.95rem;
+  color: #555;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+  .main-content, .bottom-section {
+    flex-direction: column;
+  }
+
+  .cv-container {
+    padding: 25px;
+  }
+}
